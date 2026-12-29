@@ -8,16 +8,10 @@ import "@/global.css";
 import { formatCurrency } from "@/lib/utils";
 import dayjs from "dayjs";
 import { Link } from "expo-router";
-<<<<<<< HEAD
-import { Text } from "react-native";
-import { SafeAreaView as RNSafeAreaView} from "react-native-safe-area-context";
-import {styled} from "nativewind";
-=======
-import { styled } from "nativewind";
 import { useState } from "react";
 import { FlatList, Image, Text, View } from "react-native";
-import { SafeAreaView as RNSafeAreaView } from "react-native-safe-area-context";
->>>>>>> main
+import { SafeAreaView as RNSafeAreaView} from "react-native-safe-area-context";
+import {styled} from "nativewind";
 const SafeAreaView = styled(RNSafeAreaView);
 
 export default function App() {
