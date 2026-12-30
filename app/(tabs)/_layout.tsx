@@ -1,5 +1,6 @@
-import {Tabs} from "expo-router";
+import { Redirect, Tabs } from "expo-router";
 import {tabs} from "@/constants/data";
+import { useAuth } from "@clerk/expo";
 import {View, Image} from "react-native";
 import {colors, components} from '@/constants/theme';
 import clsx from "clsx";
@@ -19,16 +20,12 @@ const TabIcon = ({focused, icon}: TabIconProps) => {
 };
 
 const TabLayout = () => {
-  // const { isSignedIn, isLoaded } = useAuth();
+  const { isSignedIn, isLoaded } = useAuth();
   const insets = useSafeAreaInsets();
 
-  // if (!isLoaded) {
-  //   return null;
-  // }
+  if (!isLoaded) return null;
 
-  // if (!isSignedIn) {
-  //   return <Redirect href="/(auth)/sign-in" />;
-  // }
+  if (!isSignedIn) return <Redirect href="/(auth)/sign-in" />;
 
   return (
     <Tabs screenOptions={{
