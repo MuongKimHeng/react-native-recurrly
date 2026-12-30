@@ -302,8 +302,48 @@
         @apply text-xs font-sans-medium text-destructive;
     }
 
+    .auth-error-banner {
+        @apply rounded-xl bg-destructive/10 px-3 py-2 text-sm;
+    }
+
     .auth-helper {
         @apply text-sm font-sans-medium text-muted-foreground;
+    }
+
+    .auth-password-field {
+        @apply relative;
+    }
+
+    .auth-password-field .auth-input {
+        @apply pr-16;
+    }
+
+    .auth-password-toggle {
+        @apply absolute bottom-4 right-4;
+    }
+
+    .auth-password-toggle-text {
+        @apply text-sm font-sans-bold text-accent;
+    }
+
+    .auth-forgot-row {
+        @apply items-end;
+    }
+
+    .auth-restart {
+        @apply self-center py-2;
+    }
+
+    .auth-restart-text {
+        @apply text-sm font-sans-semibold text-accent;
+    }
+
+    .auth-notice {
+        @apply rounded-2xl border border-accent/30 bg-accent/10 p-4;
+    }
+
+    .auth-notice-text {
+        @apply text-sm font-sans-medium text-primary;
     }
 
     .auth-button {
@@ -416,5 +456,61 @@
 
     .category-chip-text-active {
         @apply text-accent;
+    }
+
+    .settings-title {
+        @apply text-3xl font-sans-bold text-primary;
+    }
+
+    .settings-subtitle {
+        @apply mt-1 text-sm font-sans-medium text-muted-foreground;
+    }
+
+    .settings-section {
+        @apply mt-8 gap-3;
+    }
+
+    .settings-section-title {
+        @apply text-sm font-sans-bold uppercase tracking-[1px] text-muted-foreground;
+    }
+
+    .settings-error {
+        @apply text-sm font-sans-medium text-destructive;
+    }
+
+    .settings-account-card {
+        @apply flex-row items-center gap-4 rounded-2xl border border-border bg-card p-4;
+    }
+
+    .settings-avatar {
+        @apply size-14 items-center justify-center rounded-full bg-accent;
+    }
+
+    .settings-avatar-text {
+        @apply text-xl font-sans-bold text-primary;
+    }
+
+    .settings-account-copy {
+        @apply min-w-0 flex-1 gap-1;
+    }
+
+    .settings-name {
+        @apply text-base font-sans-bold text-primary;
+    }
+
+    .settings-email {
+        @apply text-sm font-sans-medium text-muted-foreground;
+    }
+
+    .settings-signout {
+        @apply items-center rounded-2xl border border-accent/30 bg-accent/10 py-4;
+    }
+
+    .settings-signout-disabled {
+        @apply opacity-50;
+    }
+
+    .settings-signout-text {
+        @apply text-base font-sans-bold text-primary;
     }
 }
